@@ -850,3 +850,11 @@ The project brings together:
 <p align="center">
   Built with Python, Machine Learning, Generative AI, and Chrome Extension Technologies.
 </p>
+
+steps to run:
+cd /Users/jigyasa/Vscode-me/cognio
+ls
+docker compose down
+docker compose up -d --build
+
+url: http://localhost:5500/test1.html
